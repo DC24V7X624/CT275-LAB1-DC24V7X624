@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hộp Thoại Đăng Nhập</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="ex3/css/all.min.css">
+
+    <style>
+        
+        .modal-login .modal-content {
+            border-radius: 10px;
+        }
+        .modal-login .modal-header {
+            border-bottom: none;
+            justify-content: center; 
+            position: relative; 
+        }
+        .modal-login .modal-title {
+            font-size: 1.8rem; 
+            font-weight: bold;
+        }
+        .modal-login .btn-close {
+            position: absolute;
+            right: 15px;
+            top: 15px;
+            background: transparent; 
+            font-size: 1.5rem; 
+            color: #000; 
+        }
+        .modal-login .modal-body {
+            padding: 20px 30px; 
+        }
+        .modal-login .modal-footer {
+            border-top: none;
+            justify-content: center; 
+        }
+        .modal-login .form-label {
+            font-weight: bold; 
+        }
+        .modal-login .form-control {
+            padding: 10px 15px; 
+            font-size: 1rem;
+        }
+        .modal-login .form-check-label {
+            font-size: 0.9rem; 
+        }
+        .modal-login .btn-primary {
+            background-color: #007bff; 
+            border-color: #007bff;
+            padding: 10px 20px;
+            font-size: 1rem;
+            width: 100%; 
+        }
+        .modal-login .btn-link {
+            color: #007bff; 
+            text-decoration: underline;
+        }
+        .modal-login .btn-secondary {
+             background-color: #6c757d; 
+             border-color: #6c757d;
+        }
+       
+        .modal-login .fa-lock, .modal-login .fa-user {
+            color: #007bff; 
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mt-5 text-center">
+        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#loginModal">
+            Mở hộp thoại đăng nhập
+        </button>
+    </div>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-login">
+                <div class="modal-header">
+                   
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                   
+                    <h5 class="modal-title" id="loginModalLabel">
+                        <i class="fas fa-lock"></i> Đăng Nhập
+                    </h5>
+                </div>
+                <div class="modal-body">
+                     <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="modalEmail" class="form-label"><i class="fas fa-user"></i> Email</label>
+                            <input type="email" class="form-control" id="modalEmail" placeholder="Nhập địa chỉ email" required>
+                        </div>
+                      
+                        <div class="mb-3">
+                            <label for="modalPassword" class="form-label"><i class="fas fa-lock"></i> Mật khẩu</label>
+                            <input type="password" class="form-control" id="modalPassword" placeholder="Nhập mật khẩu" required>
+                        </div>
+                        
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="modalRememberMe">
+                            <label class="form-check-label" for="modalRememberMe">Ghi nhớ tôi</label>
+                        </div>
+                      
+                        <button type="submit" class="btn btn-primary w-100">Đăng Nhập</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                   
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy bỏ</button>
+                    <a href="#" class="btn btn-link">Quên mật khẩu?</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
